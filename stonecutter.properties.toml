@@ -2,7 +2,7 @@
 mod.id = "mapstitch"
 mod.name = "MapStitch"
 mod.group = "me.pajic"
-mod.version = "1.2.2"
+mod.version = "1.2.2a"
 mod.description = "World map and minimap using vanilla maps"
 mod.authors = "pajic"
 mod.contributors = "Luth, MerryDreambound"
@@ -52,7 +52,7 @@ dev.runtime_optionals = ["curios", "emi"]
 
 ["1.21.1"]
 dep.jei.coords = "mezz.jei:jei-1.21.1-$loader-api:$version"
-optional.jei = "19.76.1.484"
+optional.jei = "19.70.0.469"
 mod.mc_releases = ["1.21", "1.21.1"]
 loader.neo = "21.1.262"
 dep.trinkets.coords = "dev.emi:$id:$version"
